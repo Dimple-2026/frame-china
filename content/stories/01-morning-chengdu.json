@@ -9,7 +9,7 @@
   "scene": "Morning",
   "scene_zh": "清晨",
   "sensory": ["steam", "sichuan pepper", "wet pavement", "distant mahjong"],
-  "cover": "/static/images/chengdu-morning.png",
+  "cover": "/static/images/chengdu-morning.webp",
   "excerpt": "At 7 a.m. in an alley off Chunxi Road, the day begins with steam rising from a bowl of red oil. Clara learned to eat here before she learned to speak.",
   "body": [
     "The first thing you notice is the sound. Not traffic — the soft slap of dough against a wooden board, a radio playing a distant news bulletin, someone laughing two streets away. Chengdu does not announce its morning. It leaks into it.",

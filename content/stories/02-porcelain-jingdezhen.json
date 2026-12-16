@@ -9,7 +9,7 @@
   "scene": "Making",
   "scene_zh": "造物",
   "sensory": ["wet clay", "wheel hum", "kiln heat", "chipped porcelain"],
-  "cover": "/static/images/jingdezhen-clay.png",
+  "cover": "/static/images/jingdezhen-clay.webp",
   "excerpt": "In Jingdezhen, perfection is not the point. The city has spent a thousand years learning what a crack can become.",
   "body": [
     "Everywhere you look in Jingdezhen, there is broken porcelain. It lines the old walls, it piles up behind studios, it crunches underfoot in the markets. This is not a city that hides its mistakes.",
