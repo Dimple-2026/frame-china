@@ -1,0 +1,17 @@
+{
+  "name_en": "Frame China",
+  "name_zh": "镜头里的中国",
+  "tagline_en": "A window into China, one scene at a time.",
+  "tagline_zh": "一帧一帧，看见中国。",
+  "description": "Frame China tells stories of everyday life in China through the eyes of people who are here — short cinematic scenes, real voices, and the small details that guidebooks miss.",
+  "lang": "en",
+  "locale": "en_US",
+  "url": "https://www.inframechina.com",
+  "author": "Frame China Editorial",
+  "nav": [
+    { "label": "A Day In", "href": "/a-day-in/", "label_zh": "一天" },
+    { "label": "Scene Library", "href": "/scenes/", "label_zh": "场景库" },
+    { "label": "People", "href": "/people/", "label_zh": "人物" },
+    { "label": "About", "href": "/about/", "label_zh": "关于" }
+  ]
+}

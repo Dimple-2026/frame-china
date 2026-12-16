@@ -1,0 +1,25 @@
+{
+  "slug": "porcelain-jingdezhen",
+  "title": "The City Made of Broken Things",
+  "title_zh": "一座由碎片组成的城市",
+  "city": "Jingdezhen",
+  "city_zh": "景德镇",
+  "identity": "Mateo, a Spanish ceramicist learning where the clay comes from",
+  "identity_zh": "Mateo，一位追寻泥土来源的西班牙陶艺家",
+  "scene": "Making",
+  "scene_zh": "造物",
+  "sensory": ["wet clay", "wheel hum", "kiln heat", "chipped porcelain"],
+  "cover": "/static/images/jingdezhen-clay.png",
+  "excerpt": "In Jingdezhen, perfection is not the point. The city has spent a thousand years learning what a crack can become.",
+  "body": [
+    "Everywhere you look in Jingdezhen, there is broken porcelain. It lines the old walls, it piles up behind studios, it crunches underfoot in the markets. This is not a city that hides its mistakes.",
+    "Mateo works the wheel with his elbows, trying to center a lump of clay the size of his fist. The master next to him does it in eleven seconds, without looking. Mateo takes four minutes, and the clay still wobbles.",
+    "\"They say a good potter throws away forty bowls to keep one,\" he says. \"But I've never seen anyone throw anything away here. The broken ones become mosaic. The cracked ones become something else.\"",
+    "At dusk, the kilns glow orange along the river. The air smells of woodsmoke and wet earth. Two thousand years of trial and error, still warm."
+  ],
+  "voiceover": "景德镇到处都是碎瓷。它们砌进墙里、堆在工作室后头、在市场脚下咯吱作响。这不是一座隐藏失败的城市——它用一千年，学会了裂痕能变成什么。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld close-up. A potter's hands centering wet clay on a spinning wheel, clay slipping, re-centering. Warm workshop light. Background: shelves of chipped porcelain and glowing kiln orange through a doorway. Sound: wheel hum, wet slap of clay, distant kiln crackle. Tactile, patient, no narration text. Mateo, a Spanish man in an apron, in soft focus at the edge of frame.",
+  "date": "2026-12-15",
+  "tags": ["craft", "making", "heritage", "jingdezhen"],
+  "read_time": 5
+}

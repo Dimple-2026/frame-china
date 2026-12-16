@@ -1,0 +1,25 @@
+{
+  "slug": "morning-chengdu",
+  "title": "The City That Wakes Up in a Bowl of Soup",
+  "title_zh": "在一碗汤里醒来的城市",
+  "city": "Chengdu",
+  "city_zh": "成都",
+  "identity": "Clara, a French illustrator who moved to Chengdu for the slow life",
+  "identity_zh": " Clara，一位为慢生活搬到成都的法国插画师",
+  "scene": "Morning",
+  "scene_zh": "清晨",
+  "sensory": ["steam", "sichuan pepper", "wet pavement", "distant mahjong"],
+  "cover": "/static/images/chengdu-morning.png",
+  "excerpt": "At 7 a.m. in an alley off Chunxi Road, the day begins with steam rising from a bowl of red oil. Clara learned to eat here before she learned to speak.",
+  "body": [
+    "The first thing you notice is the sound. Not traffic — the soft slap of dough against a wooden board, a radio playing a distant news bulletin, someone laughing two streets away. Chengdu does not announce its morning. It leaks into it.",
+    "Clara sits on a plastic stool, knees tucked high, watching the owner ladle red oil into a bowl. She has been coming here for eight months. She orders with three words and a nod. The owner knows she likes extra peppermint.",
+    "\"In France, breakfast is private,\" she says. \"Here it happens on the street. You don't eat breakfast — you join it.\"",
+    "By 7:40 the alley is full. Office workers, a grandmother with a schoolchild, a delivery rider balancing two hours of breakfast on his handlebars. Nobody is in a hurry to leave. The soup is still steaming."
+  ],
+  "voiceover": "成都不用闹钟叫醒。它是被一碗红油面、一句早、和巷子里的第一声麻将叫醒的。早上七点，我坐在这张塑料凳上——没有私密早餐，只有整条街一起醒来。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld. A narrow Chengdu alley at 7am, wet pavement. Steam rises from a steaming bowl of red oil noodles in the foreground. A young French woman with a sketchbook sits on a low plastic stool, knees tucked high. Soft morning light filters through tree leaves. Sound design: dough slapping wood, distant mahjong tiles, a radio. Warm, tactile, unhurried. No narration text on screen.",
+  "date": "2026-12-16",
+  "tags": ["food", "morning", "daily-life", "chengdu"],
+  "read_time": 4
+}

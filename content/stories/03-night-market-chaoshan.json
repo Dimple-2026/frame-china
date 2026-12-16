@@ -1,0 +1,25 @@
+{
+  "slug": "night-market-chaoshan",
+  "title": "Where the Night Eats",
+  "title_zh": "夜在这里被吃掉",
+  "city": "Chaoshan",
+  "city_zh": "潮汕",
+  "identity": "Nina, a German sound engineer recording the city after dark",
+  "identity_zh": "Nina，一位在夜里录音的德国声音工程师",
+  "scene": "Night",
+  "scene_zh": "夜",
+  "sensory": ["charcoal smoke", "sizzling oil", "teochew dialect", "neon"],
+  "cover": "/static/images/chaoshan-night.png",
+  "excerpt": "Nina came to record the sounds of a food street. She left with a recording of a city that talks with its mouth full.",
+  "body": [
+    "The street does not get quiet after dark. It changes key. By 10 p.m. the mothers have finished their shopping and the grandfathers have taken their places at the plastic tables, ordering the same dishes in the same order for thirty years.",
+    "Nina holds a microphone near a wok. What she hears is not one sound but a layer: oil hitting metal, a cleaver on bone, the high rapid click of Teochew from three tables at once, all under a single humming neon sign.",
+    "I wanted to capture the food, she says. But the real sound is the people. They eat loudly here. Nobody asks them to be quiet.",
+    "At midnight, a vendor hands her a bowl of oyster omelette on a paper plate. She eats it standing up, between takes. It is the best thing she has tasted all week, and she cannot describe why."
+  ],
+  "voiceover": "我来潮汕录食物的声音，最后录下的，是一座满嘴食物说话的城市。晚上十点，油锅、菜刀、潮汕话，三层声音叠在一块霓虹灯下。没有人叫他们小声——这里吃东西，本来就是大声的。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld. A Chaoshan night food street at 10pm, warm neon signs, charcoal smoke drifting. Close-up of a wok: oil sizzling, a cleaver hitting bone, steam. A German woman with a microphone and headphones stands at the edge, recording. Background diners eat loudly at plastic tables. Sound design: sizzling oil, cleaver, rapid Teochew dialect, neon hum. Immersive, alive, no narration text.",
+  "date": "2026-12-14",
+  "tags": ["food", "night", "sound", "chaoshan"],
+  "read_time": 4
+}
