@@ -7,3 +7,7 @@ directory = "./dist"
 [[routes]]
 pattern = "www.inframechina.com"
 custom_domain = true
+
+[[routes]]
+pattern = "inframechina.com"
+custom_domain = true
