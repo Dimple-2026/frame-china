@@ -3,3 +3,7 @@ compatibility_date = "2026-12-16"
 
 [assets]
 directory = "./dist"
+
+[[routes]]
+pattern = "www.inframechina.com"
+custom_domain = true
