@@ -1,0 +1,25 @@
+{
+  "slug": "dawn-wall-xian",
+  "title": "Before the Wall Wakes",
+  "title_zh": "城墙醒来之前",
+  "city": "Xi'an",
+  "city_zh": "西安",
+  "identity": "Daniel, a Kenyan marathon runner training on the City Wall before sunrise",
+  "identity_zh": "Daniel，一位天亮前在城墙上训练的肯尼亚马拉松跑者",
+  "scene": "Dawn",
+  "scene_zh": "破晓",
+  "sensory": ["cold stone", "bun-stall steam", "running footsteps", "first light"],
+  "cover": "/static/images/xian-dawn.webp",
+  "excerpt": "For forty minutes each morning, a thirteen-kilometre wall belongs to one runner and a man with a broom. Then the gates open and the city takes it back.",
+  "body": [
+    "At 5:40 the wall is still the colour of the night. Daniel starts at the South Gate in a thin jacket, his breath visible for the first three kilometres. The stones under his shoes are six hundred years old and cold enough to feel through the soles.",
+    "He is not alone, exactly. An old man sweeps the same stretch every morning with a broom made of twigs. At the far end a stall owner lifts the lid off a steamer, and the steam goes straight up into the blue. A radio somewhere below plays the same news bulletin Daniel has heard every day for eight months without understanding a word.",
+    "You run the whole wall? the sweep asks him one morning, in the kind of English people here try out with a smile. Every day, Daniel says. It is the only time it belongs to me.",
+    "By seven the first light turns the tiled rooftops gold and the gates open. Visitors arrive with cameras and thermoses. Daniel stops at the stall, buys two buns, and walks back down. He will be here again tomorrow at 5:40, for the forty minutes when a city this old still feels like it is just waking up."
+  ],
+  "voiceover": "早上五点四十，城墙还是夜的颜色。一个肯尼亚跑者从南门起跑，脚底是六百年的青砖，凉得能透进鞋里。七点，门开了，游人和相机涌上来。他买两个包子走下去——明天五点四十他还会来，为了那四十分钟，这座老城还没醒透的样子。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld tracking shot. Pre-dawn on the Xi'an City Wall: a Kenyan runner in a thin jacket mid-stride on ancient grey stone, breath visible in cold air. Wide ancient wall stretching into blue darkness, tiled rooftops below. An old man sweeps with a twig broom in soft focus; a bun-stall steamer lid lifts, steam rising vertically. First pale gold light reaches the rooftops. Sound design: rhythmic running footsteps on stone, broom bristles, distant radio bulletin, quiet wind. Cold blue turning warm, film grain, no narration text.",
+  "date": "2026-12-17",
+  "tags": ["dawn", "xian", "running", "city wall"],
+  "read_time": 4
+}
