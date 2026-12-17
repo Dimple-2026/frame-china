@@ -55,11 +55,12 @@ def footer():
   <div class="footer-note">{e(site["description"])}<br>&copy; {datetime.now().year} {e(site["author"])}. All rights reserved.</div>
 </div></footer>'''
 
-def page(title, description, body, ld=None, og_image=""):
+def page(title, description, body, ld=None, og_image="", canonical=None):
     ld_tag = ""
     if ld:
         ld_tag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     og = f'<meta property="og:image" content="{e(og_image)}">' if og_image else ""
+    canon = canonical or BASE + "/"
     return f'''<!DOCTYPE html>
 <html lang="{e(site["lang"])}">
 <head>
@@ -70,9 +71,9 @@ def page(title, description, body, ld=None, og_image=""):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(title)} — {e(site["name_en"])}">
 <meta property="og:description" content="{e(description)}">
-<meta property="og:url" content="{e(BASE)}">
+<meta property="og:url" content="{e(canon)}">
 {og}
-<link rel="canonical" href="{e(BASE)}">
+<link rel="canonical" href="{e(canon)}">
 <link rel="stylesheet" href="/static/css/style.css">
 {ld_tag}
 </head>
@@ -204,15 +205,15 @@ def build_story(s):
   </div>
 </div></article>
 </main>'''
-    return page(s["title"], s["excerpt"], body, ld, s["cover"])
+    return page(s["title"], s["excerpt"], body, ld, s["cover"], canonical=BASE + "/stories/" + s["slug"] + "/")
 
 # ---------- list pages ----------
-def list_page(title, zh, intro, items):
+def list_page(title, zh, intro, items, path):
     body = f'''<main><div class="wrap">
   <div class="page-head"><h1>{e(title)}</h1><div class="zh">{e(zh)}</div><p>{e(intro)}</p></div>
   <div class="grid-3">{items}</div>
 </div></main>'''
-    return page(title, intro, body)
+    return page(title, intro, body, canonical=BASE + path)
 
 def build_about():
     intro = "Frame China is a window into the China that guidebooks skip — everyday life, seen by the people actually living it."
@@ -227,7 +228,7 @@ def build_about():
     <p>We don't take a Chinese article and turn it into English. We rebuild the story for a reader who has never been here — with the context, the senses, and the humanity intact.</p>
   </div>
 </div></main>'''
-    return page("About", intro, body)
+    return page("About", intro, body, canonical=BASE + "/about/")
 
 # ---------- sitemap / robots ----------
 def build_sitemap():
@@ -271,13 +272,13 @@ def main():
 
     write("index.html", build_home())
     write("about/index.html", build_about())
-    write("a-day-in/index.html", list_page("A Day In", "一天", "One city, one person, one day. Follow a real morning, afternoon, or night from the inside.", "".join(card(s) for s in stories)))
-    write("scenes/index.html", list_page("Scene Library", "场景库", "Browse by the moment, not the map. Steam, making, night, quiet — the textures of a place.", "".join(card(s) for s in stories)))
+    write("a-day-in/index.html", list_page("A Day In", "一天", "One city, one person, one day. Follow a real morning, afternoon, or night from the inside.", "".join(card(s) for s in stories), "/a-day-in/"))
+    write("scenes/index.html", list_page("Scene Library", "场景库", "Browse by the moment, not the map. Steam, making, night, quiet — the textures of a place.", "".join(card(s) for s in stories), "/scenes/"))
     people_items = "".join(
         f'<div class="person-card"><div class="name">{e(s["identity"].split(",")[0])}</div><div class="role">{e(s["city"])} · {e(s["scene"])}</div><p>{e(s["excerpt"])}</p></div>'
         for s in stories
     )
-    write("people/index.html", list_page("People", "人物", "The people who let us see the China they live in.", people_items))
+    write("people/index.html", list_page("People", "人物", "The people who let us see the China they live in.", people_items, "/people/"))
     for s in stories:
         write(f'stories/{s["slug"]}/index.html', build_story(s))
     write("sitemap.xml", build_sitemap())
