@@ -1,0 +1,25 @@
+{
+  "slug": "no-ground-floor-chongqing",
+  "title": "The City With No Ground Floor",
+  "title_zh": "没有一楼的城市",
+  "city": "Chongqing",
+  "city_zh": "重庆",
+  "identity": "Inès, a Portuguese photographer who came for the fog and stayed for the stairs",
+  "identity_zh": "Inès，一位为雾而来、却为那些台阶留下的葡萄牙摄影师",
+  "scene": "Dusk",
+  "scene_zh": "黄昏",
+  "sensory": ["river fog", "chili steam", "monorail rumble", "wet stone steps"],
+  "cover": "/static/images/chongqing-dusk.webp",
+  "excerpt": "At dusk in Chongqing, the fog rises off the river and the stairs rise off the street. Inès came to photograph a skyline; she stayed to photograph the climb.",
+  "body": [
+    "At 6:40 the fog climbs off the Yangtze and settles into the stairwell like a held breath. Inès starts at the bottom of a flight off Linjiangmen, camera pressed to her chest, counting steps she knows she will never finish counting. Chongqing does not spread out. It stacks.",
+    "Above her, a monorail slides into the nineteenth floor of a residential tower — a silver ribbon passing through somebody's living room. On the steps, an old woman in rubber shoes climbs past with two baskets of oranges on her back, one hand on the wet rail, never once looking up at the train.",
+    "\"You photograph nothing,\" a man says from a doorway, peeling an orange. \"No mountains. No lights.\" Inès lowers the camera. \"I photograph the way up,\" she says, and he laughs as if she has finally said something sensible.",
+    "By seven the fog thickens and the windows above her turn gold, one by one. She stops trying to frame the skyline and follows the woman with the oranges up another hundred steps, steadying a basket at the corner. Tomorrow she will come back at the same hour — not for the view, but for the climb."
+  ],
+  "voiceover": "重庆的傍晚，雾从江里升起来，楼梯从街边往上爬。伊内斯本来是来拍天际线的，最后拍下的，却是一级一级的台阶。邻居说，你拍这些干嘛。她说，我在拍往上走的路。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld slow tilt-up. Dusk in Chongqing: a steep wet stone staircase vanishing into river fog. A Portuguese woman with a camera climbs; an elderly porter with two baskets of oranges passes her without stopping. Above, a monorail glides through the nineteenth floor of a residential tower, silver against warm gold window light. Chili steam drifts from an open hotpot window across the frame. Sound design: distant monorail rumble, wet footsteps on stone, an orange being peeled, low river hum. Muted warm tones, film grain, tactile, no narration text on screen.",
+  "date": "2026-12-18",
+  "tags": ["dusk", "chongqing", "stairs", "fog"],
+  "read_time": 4
+}

@@ -5,3 +5,4 @@
 日期 | 标题 | 城市 | slug
 --- | --- | --- | ---
 2026-12-17 | Before the Wall Wakes | Xi'an | dawn-wall-xian
+2026-12-18 | The City With No Ground Floor | Chongqing | no-ground-floor-chongqing
