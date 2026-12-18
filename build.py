@@ -28,6 +28,8 @@ for fn in sorted(os.listdir(STORIES)):
 stories.sort(key=lambda s: s.get("date", ""), reverse=True)
 
 BASE = site["url"].rstrip("/")
+# Sister site: the practical toolkit for visitors. Linked from every page.
+SISTER = "https://tools.inframechina.com"
 
 # ---------- shared fragments ----------
 def header():
@@ -51,7 +53,7 @@ def footer():
     <div class="brand-en">{e(site["name_en"])}</div>
     <div style="font-size:13px;margin-top:8px;letter-spacing:.2em;color:#8f887c">{e(site["name_zh"])}</div>
   </div>
-  <div class="footer-links">{links}</div>
+  <div class="footer-links">{links}<a href="{e(SISTER)}/">China Sorted ↗</a></div>
   <div class="footer-note">{e(site["description"])}<br>&copy; {datetime.now().year} {e(site["author"])}. All rights reserved.</div>
 </div></footer>'''
 
@@ -95,6 +97,14 @@ def card(s):
   <div class="card-title-zh">{e(s["title_zh"])}</div>
   <div class="card-excerpt">{e(s["excerpt"])}</div>
 </a>'''
+
+def sister_block(heading, zh, line, cta="Practical China toolkit →"):
+    """A small, reusable cross-site nudge toward the visitor toolkit."""
+    return f'''<section class="section" style="background:var(--paper-deep)"><div class="wrap">
+  <div class="section-head"><h2>{e(heading)}</h2><span class="zh">{e(zh)}</span></div>
+  <p style="max-width:660px;line-height:1.8">{e(line)}</p>
+  <p style="margin-top:18px"><a class="read-link" href="{e(SISTER)}/">{e(cta)}</a></p>
+</div></section>'''
 
 # ---------- home ----------
 def build_home():
@@ -157,6 +167,8 @@ def build_home():
   <div class="section-head"><h2>Browse by Moment</h2><span class="zh">按时刻浏览</span></div>
   <div class="scene-strip">{chips}</div>
 </div></section>
+
+{sister_block("Actually going to China?", "出发前", "The stories show what daily life here feels like. For the practical side — payments, visa-free entry, budgets, and the exact Chinese words to show a driver or a cashier — use our sister toolkit.", "Sort the logistics on China Sorted →")}
 </main>'''
     return page("A window into China, one scene at a time", site["description"], body, ld, feat["cover"])
 
@@ -167,18 +179,37 @@ def build_story(s):
     )
     tags = "".join(f"<span>{e(t)}</span>" for t in s["sensory"])
     published = datetime.strptime(s["date"], "%Y-%m-%d").replace(tzinfo=timezone.utc).isoformat()
-    ld = {
+    story_url = BASE + "/stories/" + s["slug"] + "/"
+    # Keep the editorial voice, but make the page discoverable: city + scene keywords.
+    desc = f'{s["excerpt"]} A {s["scene"].lower()} scene in {s["city"]}, China — everyday life seen from the inside.'
+    article_ld = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": s["title"],
-        "description": s["excerpt"],
+        "description": desc,
         "image": BASE + s["cover"],
         "datePublished": published,
         "author": {"@type": "Person", "name": site["author"]},
         "publisher": {"@type": "Organization", "name": site["name_en"]},
-        "mainEntityOfPage": BASE + "/stories/" + s["slug"] + "/",
+        "mainEntityOfPage": story_url,
         "inLanguage": "en"
     }
+    crumb_ld = {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Frame China", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "A Day In", "item": BASE + "/a-day-in/"},
+            {"@type": "ListItem", "position": 3, "name": s["title"], "item": story_url}
+        ]
+    }
+    ld = {"@context": "https://schema.org", "@graph": [article_ld, crumb_ld]}
+    # Related: same city first, then same scene, then newest.
+    others = [o for o in stories if o["slug"] != s["slug"]]
+    ranked = sorted(others, key=lambda o: (
+        0 if o["city"] == s["city"] else 1 if o["scene"] == s["scene"] else 2,
+        -int(o.get("date", "0").replace("-", "") or 0)
+    ))
+    related = "".join(card(o) for o in ranked[:3])
     body = f'''<main>
 <div class="article-header"><div class="narrow">
   <div class="eyebrow">{e(s["scene"])} · {e(s["city"])} · {e(s["read_time"])} MIN READ</div>
@@ -204,16 +235,25 @@ def build_story(s):
     </div>
   </div>
 </div></article>
+
+<section class="section" style="background:var(--paper-deep)"><div class="wrap">
+  <div class="section-head"><h2>More Frames</h2><span class="zh">继续看</span><a href="/a-day-in/">All stories →</a></div>
+  <div class="grid-3">{related}</div>
+</div></section>
+
+{sister_block("Going to " + s["city"] + "?", "实用信息", "Before you go, sort out payments, entry rules and the Chinese phrases you'll actually need on the ground.", "Practical China toolkit →")}
 </main>'''
-    return page(s["title"], s["excerpt"], body, ld, s["cover"], canonical=BASE + "/stories/" + s["slug"] + "/")
+    return page(s["title"], desc, body, ld, s["cover"], canonical=story_url)
 
 # ---------- list pages ----------
 def list_page(title, zh, intro, items, path):
     body = f'''<main><div class="wrap">
   <div class="page-head"><h1>{e(title)}</h1><div class="zh">{e(zh)}</div><p>{e(intro)}</p></div>
   <div class="grid-3">{items}</div>
-</div></main>'''
-    return page(title, intro, body, canonical=BASE + path)
+</div>
+{sister_block("Planning a trip?", "出发前", "Sort the practical side first: payments, visa-free entry, budgets and the Chinese phrases you can show to staff.", "Open China Sorted →")}
+</main>'''
+    return page(title, intro + " Everyday life in China, one scene at a time.", body, canonical=BASE + path)
 
 def build_about():
     intro = "Frame China is a window into the China that guidebooks skip — everyday life, seen by the people actually living it."
@@ -226,6 +266,8 @@ def build_about():
     <p>We are not a booking platform. We are a magazine that happens to be on the web. If a story makes you want to visit, good — but the story has to stand on its own first.</p>
     <h2>Bridge, don't translate.</h2>
     <p>We don't take a Chinese article and turn it into English. We rebuild the story for a reader who has never been here — with the context, the senses, and the humanity intact.</p>
+    <h2>If you're actually travelling</h2>
+    <p>The practical companion is <a href="{e(SISTER)}/">China Sorted ↗</a> — visa-free rules, payment setup, a budget calculator, a phrase card and a dietary card you can show in a restaurant. Sort the logistics there, then come back here to see what you're going to.</p>
   </div>
 </div></main>'''
     return page("About", intro, body, canonical=BASE + "/about/")
