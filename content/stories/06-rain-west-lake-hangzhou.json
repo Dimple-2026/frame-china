@@ -1,0 +1,25 @@
+{
+  "slug": "rain-west-lake-hangzhou",
+  "title": "When the Lake Turns to Ink",
+  "title_zh": "湖水变成水墨的时候",
+  "city": "Hangzhou",
+  "city_zh": "杭州",
+  "identity": "Sofia, a Brazilian documentary maker who came to film Hangzhou's tea villages and stayed to film its rain",
+  "identity_zh": "Sofia，一位来拍杭州茶村、最后却拍起雨的巴西纪录片导演",
+  "scene": "Rain",
+  "scene_zh": "雨",
+  "sensory": ["cold drizzle", "wet willow", "tea steam", "ink-grey water"],
+  "cover": "/static/images/hangzhou-rain.webp",
+  "excerpt": "A cold December drizzle drives Sofia off the crowded shore of Hangzhou's West Lake and into a lakeside teahouse — where the rain becomes something you order, not something you wait out.",
+  "body": [
+    "By three in the afternoon the rain has thinned to a cold mist, and the willows along West Lake hang with their heads down. Sofia came to Hangzhou to film tea villages in sunlight. Instead she has spent four days filming grey water — the lake flattened into one sheet of ink, the hills behind it erased line by line.",
+    "On the lakeside promenade near Hubin, the teahouses face the water with their doors open even in winter. Sofia steps into one, dripping, and learns the only sentence she needs: \"一杯龙井\" — yì bēi Lóngjǐng, \"one cup of Longjing tea.\" The owner nods, points to a stool by the window, and a small glass cup arrives with the leaves standing upright in clear water. No menu, no English, no problem.",
+    "\"You are the third foreigner today,\" the owner says, in the careful English people use when they want to be kind. \"They come for the sun. The sun is not here.\" Sofia looks back at the lake, and for the first time understands why the old paintings look the way they do. The rain has not ruined the view. It has made the view.",
+    "Outside, the drizzle keeps falling on the empty boats tied at the jetty. Sofia leaves her camera on the table and watches a woman in a raincoat sweep the wet steps with a bamboo broom, the way people here have swept water for centuries. When the light goes flat at five, she walks back out to the promenade — not to find the sun, but to see what the mist does next."
+  ],
+  "voiceover": "我来杭州拍茶村，结果连着四天拍到的都是雨。湖边的茶馆冬天也敞着门，我说一句「一杯龙井」，老板就指给我靠窗的凳子。原来西湖的雨不是扫兴——它是把整幅画，重新画了一遍。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld. A cold December drizzle over Hangzhou's West Lake: willows drooping, the water a flat sheet of grey ink, distant hills lost in mist. A Brazilian woman with a small camera ducks into a lakeside teahouse whose doors stand open to the water; a clear glass cup arrives, Longjing leaves standing upright. Warm amber interior light against cold wet grey outside. Sound design: fine rain on leaves, water lapping stone steps, a bamboo broom sweeping, low room murmur. Muted ink-grey and warm amber, film grain, tactile, no narration text on screen.",
+  "date": "2026-12-19",
+  "tags": ["rain", "hangzhou", "west lake", "tea"],
+  "read_time": 4
+}

@@ -6,3 +6,4 @@
 --- | --- | --- | ---
 2026-12-17 | Before the Wall Wakes | Xi'an | dawn-wall-xian
 2026-12-18 | The City With No Ground Floor | Chongqing | no-ground-floor-chongqing
+2026-12-19 | When the Lake Turns to Ink | Hangzhou | rain-west-lake-hangzhou
