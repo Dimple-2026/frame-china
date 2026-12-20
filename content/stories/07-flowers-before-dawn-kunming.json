@@ -1,0 +1,25 @@
+{
+  "slug": "flowers-before-dawn-kunming",
+  "title": "The Flowers Leave Before Dawn",
+  "title_zh": "天亮之前，花就走了",
+  "city": "Kunming",
+  "city_zh": "昆明",
+  "identity": "Amara, a Nigerian florist who flew to Kunming to see where the stems in her Lagos shop begin",
+  "identity_zh": "Amara，一位尼日利亚花艺师，飞到昆明，想看看她拉各斯花店里的花是从哪里开始的",
+  "scene": "Flower Market",
+  "scene_zh": "花市",
+  "sensory": ["wet petals", "bucket water", "rose and carnation scent", "cool pre-dawn air"],
+  "cover": "/static/images/kunming-flowers.webp",
+  "excerpt": "At four in the morning Kunming's Dounan flower market is already loud with buckets, wet stems and fingers bargaining inside sleeves. Amara came to see where the flowers in her Lagos shop begin.",
+  "body": [
+    "At four the market is already awake. Truck tarps peel back along the edge of Dounan and the roses come out by the bucket — thousands of them, still cold from the fields, water dripping off the cut stems onto the concrete. Amara has flown eight thousand kilometres from Lagos to stand in this shed, and for a moment she does nothing but listen: the soft snap of stems being trimmed, the slosh of water, the low hum of a hundred conversations before sunrise.",
+    "The trading hall opens before dawn and the prices here are not spoken aloud. A seller holds out a hand inside her sleeve and works the fingers — one, two, five — and Amara learns to answer the same way. The one sentence she really needs is simple: \"这个多少钱？\" — zhè ge duō shao qián, \"how much is this?\" The woman behind the bucket laughs, shows her the fingers again, and wraps a bundle in old newspaper for the journey home. No sign, no English, no problem.",
+    "\"Where does it go?\" Amara asks, nodding at the crates being sealed and stacked. \"Everywhere,\" the woman says, in the two words of English she keeps for this question. She mimes a plane with her hands, then a shop counter, then a vase. For the first time Amara understands that the roses in her shop in Lagos and the roses in this bucket are tied by the same invisible thread — and that the thread starts here, at four in the morning, in the cold.",
+    "By six the first light reaches the market roof and the buckets stand empty, hauled away on squeaking handcarts. Amara walks out carrying one bundle wrapped in damp newspaper, already picturing it in a vase back home. The flowers leave before the city wakes — that is the whole point of a place like this. She will be here again tomorrow at four, to watch them go."
+  ],
+  "voiceover": "凌晨四点，昆明的斗南花市就醒了。卸下来的玫瑰还带着田里的凉气，水顺着花茎往下滴。这里的价钱不说出口，都藏在袖子里用手比。我在拉各斯花店卖的花，原来都是从这里、天亮之前出发的。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld. Pre-dawn at Kunming's Dounan flower market: truck tarps lifted, buckets of cold wet roses dripping onto concrete, a Nigerian woman florist moving among the stalls. Tight close-up of two hands bargaining with fingers hidden inside a sleeve, then a bundle of stems wrapped in old newspaper. Cool blue pre-dawn light broken by warm stall lamps, water droplets on petals, tactile petal texture. Sound design: stems snapping, water sloshing in buckets, handcart wheels squeaking, low market murmur, a distant truck engine. Muted cool blue and warm amber, film grain, no narration text on screen.",
+  "date": "2026-12-20",
+  "tags": ["flower market", "kunming", "dounan", "flowers"],
+  "read_time": 4
+}
