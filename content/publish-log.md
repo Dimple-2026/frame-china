@@ -8,3 +8,4 @@
 2026-12-18 | The City With No Ground Floor | Chongqing | no-ground-floor-chongqing
 2026-12-19 | When the Lake Turns to Ink | Hangzhou | rain-west-lake-hangzhou
 2026-12-20 | The Flowers Leave Before Dawn | Kunming | flowers-before-dawn-kunming
+2026-12-21 | The River You Can Walk On | Harbin | harbin-frozen-river

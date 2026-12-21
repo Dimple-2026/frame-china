@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.inframechina.com/</loc><lastmod>2026-12-20</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.inframechina.com/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.inframechina.com/stories/harbin-frozen-river/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.inframechina.com/stories/flowers-before-dawn-kunming/</loc><lastmod>2026-12-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.inframechina.com/stories/rain-west-lake-hangzhou/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.inframechina.com/stories/no-ground-floor-chongqing/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -8,8 +9,8 @@
   <url><loc>https://www.inframechina.com/stories/morning-chengdu/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.inframechina.com/stories/porcelain-jingdezhen/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.inframechina.com/stories/night-market-chaoshan/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.inframechina.com/a-day-in/</loc><lastmod>2026-12-20</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.inframechina.com/scenes/</loc><lastmod>2026-12-20</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.inframechina.com/people/</loc><lastmod>2026-12-20</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.inframechina.com/about/</loc><lastmod>2026-12-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.inframechina.com/a-day-in/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.inframechina.com/scenes/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.inframechina.com/people/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.inframechina.com/about/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
 </urlset>

@@ -1,0 +1,25 @@
+{
+  "slug": "harbin-frozen-river",
+  "title": "The River You Can Walk On",
+  "title_zh": "可以走上去的河",
+  "city": "Harbin",
+  "city_zh": "哈尔滨",
+  "identity": "Noor, a Malaysian photographer who flew north for Harbin's ice and stayed to photograph the warmth hidden inside the cold",
+  "identity_zh": "Noor，一位从马来西亚飞来拍哈尔滨冰景的摄影师，最后拍下的却是藏在寒冷里的暖意",
+  "scene": "Ice",
+  "scene_zh": "冰",
+  "sensory": ["crunching snow", "bread steam", "bone-dry cold", "blue ice light"],
+  "cover": "/static/images/harbin-ice.webp",
+  "excerpt": "At minus twenty on Harbin's Zhongyang Street the bread shops steam and the Songhua River lies frozen a few blocks away. Noor came to photograph the ice — and found the warmth that keeps a city going.",
+  "body": [
+    "At minus twenty the air in Harbin feels less like weather and more like a wall. Noor has flown five thousand kilometres from Kuala Lumpur with a camera and a borrowed coat, and on Zhongyang Street she stops just to breathe — the steam of her own breath, the crunch of packed snow underfoot, the low winter sun turning the cobbles gold. The famous ice is only a few blocks away, but the cold has already become the story.",
+    "The trick, she learns, is to duck inside. Every few doors on Zhongyang Street a bread shop stands with its windows fogged solid, the dark Russian loaves stacked behind glass. Noor pushes in and asks the one sentence she has practised: \"有热水吗？\" — yǒu rè shuǐ ma, \"is there hot water?\" The girl behind the counter disappears, then returns with a paper cup and, without being asked, a slice of warm bread. She points out the window toward the river and makes a walking motion with two fingers. Even the cold, it seems, comes with instructions.",
+    "At the end of the street the Flood Control Monument faces the frozen Songhua, and the river is solid enough to walk on. Noor steps out onto the ice expecting a blank white nothing. Instead she finds a small city: fishermen squatting over holes, a child pulled along on a plastic sled, couples in borrowed fur hats taking photographs. The ice groans faintly underfoot, a low sound she feels through her boots more than hears. She has come all this way for a famous festival, and the best frame is this — ordinary people crossing a river that, for one season, refuses to be water.",
+    "By four the light goes the colour of bread crust and Noor's fingers have stopped working properly inside her gloves. She walks back toward the street, following the smell of yeast, and buys a loaf still warm from the oven. Back home no one will believe the river held her weight. She will show them the photograph anyway — the cobbles, the steam, the low sun, and a woman from Kuala Lumpur standing on a frozen river, finally understanding what warm means."
+  ],
+  "voiceover": "零下二十度，哈尔滨的空气像一堵墙。中央大街的面包店窗户全结了霜，我问一句「有热水吗」，姑娘就递来一杯，还多给了一片热面包。走到街尾，松花江冻得能走人——我拍了半天冰，最打动我的却是这点暖。",
+  "video_prompt": "15-second micro-cinema, 2.39:1, handheld. Harbin in deep winter: Zhongyang Street's cobblestones crunching under snow, Russian-style facades, bread-shop windows fogged solid with steam, dark loaves behind glass. A Malaysian woman photographer in a borrowed coat steps from the cold into a warm bakery; a paper cup of hot water and a slice of bread are pushed across the counter. Then the frozen Songhua River at the Flood Control Monument: a child on a plastic sled, fishermen crouched at ice holes, the low winter sun turning the ice pale gold. Sound design: snow crunching, a low groan of ice underfoot, a bakery door swishing shut, distant laughter, wind. Muted blue-white cold against warm amber interior, film grain, tactile, no narration text on screen.",
+  "date": "2026-12-21",
+  "tags": ["harbin", "ice festival", "songhua river", "winter", "zhongyang street"],
+  "read_time": 4
+}
