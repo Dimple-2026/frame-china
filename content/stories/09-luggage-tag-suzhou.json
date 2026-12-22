@@ -1,0 +1,27 @@
+{
+  "slug": "luggage-tag-suzhou",
+  "form": "object",
+  "title": "Where Do You Leave a Suitcase in Suzhou?",
+  "title_zh": "在苏州，行李该放哪儿？",
+  "city": "Suzhou",
+  "city_zh": "苏州",
+  "identity": "Niamh, a retired secondary-school teacher from Galway on her first solo trip to China",
+  "identity_zh": "Niamh，一位来自戈尔韦的退休中学教师，第一次独自来中国",
+  "scene": "Transit",
+  "scene_zh": "中转",
+  "sensory": ["stamped paper", "suitcase wheels on tile", "moat wind", "wet stone lanes"],
+  "cover": "/static/images/suzhou-luggage-tag.webp",
+  "excerpt": "At Suzhou Railway Station, a small numbered slip of paper is all that stands between a traveller and her suitcase. Niamh spends a day in the old town with nothing heavier than a coat pocket.",
+  "body": [
+    "The object is smaller than a bus ticket and thinner than a banknote: a rectangle of pale paper with a hand-written number and a blue stamp, folded twice and pressed into the lining of a wool coat. It has no barcode, no app, no English on it. For the next seven hours it is the most important thing Niamh is carrying — more important than her passport, which at least lives in a zipped pocket she can check.",
+    "She got it at Suzhou Railway Station, twenty minutes after stepping off the train, when the reality of her suitcase caught up with her. The old town here is a place of stone bridges, narrow lanes and steps slick with morning damp; wheels are a liability. Beside the concourse she had spotted a counter with a row of stacked numbered tags and a hand-lettered sign for 行李寄存. She said the one sentence she had written on a scrap of paper: \"行李可以寄存吗？\" — xíngli kěyǐ jìcún ma, \"can I leave my luggage here?\" The attendant nodded, took her bag, wrote a number on a slip, tore it off, and held it out. Before leaving, Niamh photographed the sign above the counter so she would know where to come back to.",
+    "With the paper folded into her coat, she walks out through the station entrance toward the moat. The city changes texture within a hundred metres: polished concourse tile gives way to damp flagstones, the roar of the concourse to bicycle bells and the soft slap of a cleaning cloth on a shopfront. She has no plan beyond Pingjiang Road, where the canal runs tight beside the lane and the stone paving rises and falls without warning. Twice she steps aside for a delivery tricycle; twice she is glad her hands are empty. At a small stall she buys a cup of warm soy milk and actually tastes it instead of balancing it against a handle.",
+    "By midday she is in the shade of the Humble Administrator's Garden, reading a plaque with one hand in her pocket, checking the fold of the paper with the other. It is a small, almost childish ritual, and it makes the day feel anchored. Around her, other visitors move through the courtyards with cameras and folding umbrellas; somewhere behind the rockery a groundsman sweeps fallen leaves into a neat pile. The tag is an invisible tether back to the station, and because it exists she can afford to be slow.",
+    "In the late afternoon she follows her own photograph of the sign back to the counter, hands over the folded slip, and watches the attendant match its number to the label on her suitcase. The bag comes back exactly as she left it, standing upright on the tile. Nothing about the system required an account, a password, or a single word of fluent Chinese — only that she keep a piece of paper dry and remember where she got it. Outside, the station lamps are coming on. Niamh rolls her suitcase toward the metro, thinking that the easiest days in a new city often begin with the simplest transaction."
+  ],
+  "voiceover": "「行李可以寄存吗？」——在苏州站存下箱子，换回一张写着号码的小纸条。别弄丢，也先拍一下柜台的位置，回来凭它取行李就行。",
+  "video_prompt": "2.39:1 cinematic still-camera study, overhead close-up insert opening on a pale numbered paper luggage tag with a blue stamp being folded twice and tucked into a wool coat lining, then a slow pan across a Suzhou Railway Station left-luggage counter to an older Irish woman traveller in a grey coat standing free-handed beside her hard suitcase. Soft morning window light on polished concourse tile, dust in the air; cut to a brief static tripod frame of damp flagstones and a canal-side stone bridge in the old town beyond the station entrance. Sound design: a tear of paper, suitcase wheels rolling over tile, distant station announcements, bicycle bells, a faint breeze off the moat. Muted warm tones, fine film grain, tactile editorial travel photography, no text or legible signage on screen.",
+  "date": "2026-12-22",
+  "tags": ["suzhou", "luggage storage", "railway station", "pingjiang road", "transit", "chinese phrase"],
+  "read_time": 5
+}

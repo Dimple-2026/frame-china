@@ -9,3 +9,4 @@
 2026-12-19 | When the Lake Turns to Ink | Hangzhou | rain-west-lake-hangzhou
 2026-12-20 | The Flowers Leave Before Dawn | Kunming | flowers-before-dawn-kunming
 2026-12-21 | The River You Can Walk On | Harbin | harbin-frozen-river
+2026-12-22 | Where Do You Leave a Suitcase in Suzhou? | Suzhou | luggage-tag-suzhou | form: object
