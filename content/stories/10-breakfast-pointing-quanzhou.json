@@ -1,0 +1,27 @@
+{
+  "slug": "breakfast-pointing-quanzhou",
+  "form": "dialogue",
+  "title": "I Learned to Order Breakfast by Pointing in Quanzhou",
+  "title_zh": "在泉州，我靠指一指点完了早餐",
+  "city": "Quanzhou",
+  "city_zh": "泉州",
+  "identity": "Tomás, a Chilean exchange student on a language programme in Quanzhou",
+  "identity_zh": "Tomás，一位在泉州参加语言项目的智利交换生",
+  "scene": "Breakfast",
+  "scene_zh": "早餐",
+  "sensory": ["broth steam", "enamel bowl rim", "chopped scallion", "cool arcade shade"],
+  "cover": "/static/images/quanzhou-breakfast.webp",
+  "excerpt": "At a breakfast counter off Quanzhou's Xijie, a Chilean exchange student learns to order miànxiàn hú by pointing at the rows of toppings — one short sentence at a time.",
+  "body": [
+    "\"Eat here or take away?\" The woman behind the counter in Quanzhou does not look up from the ladle. It is a little after seven on Xijie, and the steam from the broth has already fogged the glass above the trays. Tomás has been in China for five weeks and can read a street sign more easily than he can read this counter: eight shallow metal pans of toppings, a stack of enamel bowls, a hand-written sheet on the wall with no pictures.",
+    "\"一碗面线糊，\" he says, reading the characters off the sheet the way he has rehearsed them on the bus. yì wǎn miànxiàn hú — one bowl of vermicelli soup. The ladle stops. She looks at his face, then at the trays, and lifts her chin at them. \"加这个？\" — jiā zhège, \"add this?\" She taps the rim of a pan of chopped scallion with the back of the spoon. Tomás nods, then points at the small cubes of fried tofu and the pale coils of intestine. \"加这个，这个。\" She drops each into the bowl with a quick flick, pours the thin, silvery broth over the top, and pushes it toward him.",
+    "\"这个是什么？\" he asks, pointing at a dark, crisp-looking pile in the last pan. zhège shì shénme — \"what is this?\" \"醋肉,\" she says, and when he still looks blank, she mimes dipping a piece into a bowl and eating it, then makes a sour face. \"Fried pork, a little sour.\" He points once more. She adds a few pieces. The entire exchange has taken less than a minute and has consisted of four short phrases, two fingers, and one expression.",
+    "\"Pay there, then sit,\" she says in careful English, nodding toward a stool under the arcade, where the shade stays cool even after the street brightens. On the shared table sit a bottle of black vinegar, a jar of white pepper, and a stack of small spoons. Tomás watches the man opposite him stir his bowl, add a circle of vinegar, and eat with the spoon rather than chopsticks. He copies him. The vermicelli is so fine it barely needs chewing; the broth carries fried oil, scallion, and something softly sour.",
+    "When he sets the empty bowl on the edge of the table on his way out, the woman calls after him: \"明天还来？\" — míngtiān hái lái, \"coming back tomorrow?\" \"来,\" he says, and she laughs, already turning back to the ladle. Outside, the arcade opens onto Xijie, with the pale stone wall of Kaiyuan Temple a few minutes' walk away, and people are only just beginning to fill the street. He has learned the order of things here without being taught: read the sheet on the wall, point at the trays, say the two short sentences, carry the bowl yourself to the shade."
+  ],
+  "voiceover": "「一碗面线糊，加这个。」在泉州西街的早餐摊，不会说也别怕——先指一下配料盘，再把这句念出来，一碗热汤就能端上桌。桌上的醋和胡椒自己加，用勺子喝。",
+  "video_prompt": "2.39:1 cinematic dialogue study, static tripod two-shot at a Quanzhou breakfast counter on Xijie, then tight close-up inserts. A Chilean exchange student in a plain jacket faces an older woman behind a row of shallow metal topping trays who holds a ladle over a stack of enamel bowls; steam fogs the glass above the pans. Insert close-ups: a finger pointing at chopped scallion and cubes of fried tofu, the thin silvery broth being poured over fine vermicelli, a hand reaching for black vinegar at a shared table under the cool arcade shade. Soft early-morning light raking in from the street, cool grey-blue exterior against warm broth steam. Sound design: ladle against enamel, broth pouring, low street murmur, a stool scraping tile, a brief two-person exchange of voices. Muted warm tones, fine film grain, tactile editorial travel photography, no text or legible signage on screen.",
+  "date": "2026-12-23",
+  "tags": ["quanzhou", "breakfast", "ordering food", "xijie", "mianxian hu", "chinese phrase", "noodle soup"],
+  "read_time": 5
+}

@@ -10,3 +10,4 @@
 2026-12-20 | The Flowers Leave Before Dawn | Kunming | flowers-before-dawn-kunming
 2026-12-21 | The River You Can Walk On | Harbin | harbin-frozen-river
 2026-12-22 | Where Do You Leave a Suitcase in Suzhou? | Suzhou | luggage-tag-suzhou | form: object
+2026-12-23 | I Learned to Order Breakfast by Pointing in Quanzhou | Quanzhou | breakfast-pointing-quanzhou | form: dialogue
