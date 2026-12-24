@@ -1,0 +1,26 @@
+{
+  "slug": "tai-chi-xuanwu-lake-nanjing",
+  "form": "time-line",
+  "title": "Tai Chi at Xuanwu Lake Park in Nanjing",
+  "title_zh": "在南京玄武湖公园打太极的清晨",
+  "city": "Nanjing",
+  "city_zh": "南京",
+  "identity": "Ethan, a Canadian nurse on a short hospital placement in Nanjing, who walks the lake before his early shift",
+  "identity_zh": "Ethan，一位在南京短期进修的加拿大护士，早班前绕着玄武湖走一圈",
+  "scene": "Park Exercise",
+  "scene_zh": "公园晨练",
+  "sensory": ["damp stone path", "thermos steam", "soft sword whoosh", "reed and lake water"],
+  "cover": "/static/images/nanjing-xuanwu-taichi.webp",
+  "excerpt": "Before seven in the morning, Nanjing's Xuanwu Lake Park fills with tai chi groups, fan dancers and slow walkers. Ethan, a Canadian nurse on an early shift, learns how to join in without speaking more than a sentence.",
+  "body": [
+    "06:05 — The gate of Xuanwu Lake Park nearest Nanjing Railway Station is already open to the sound of shoes on damp stone. Ethan has forty minutes before his shift, so he stays on the flat lakeside path rather than crossing the causeways between the islands. Thermos lids click open on benches; a man carries two birdcages wrapped in cloth toward the trees. Nobody is in a hurry, and nobody is looking at a phone.",
+    "06:25 — On a patch of paving beside the water, a group of about twenty moves through a slow tai chi form in loose, unhurried rows. Ethan stops at the back edge, where a newcomer can stand without blocking anyone, and lifts his hands a beat late. An older woman in a faded track jacket glances over, smiles, and slows her own turn so he can follow. The useful sentence here is short: \"我可以一起练吗？\" — wǒ kěyǐ yìqǐ liàn ma, \"may I practise along?\" A nod is a complete answer.",
+    "06:50 — The exercise changes shape as the light does. A few steps away, someone opens a folding fan with a sharp snap; further along the path, a group swings wooden swords in a low, airy rhythm that ends in a soft whoosh. Ethan keeps walking. On the benches, jackets are hung over branches and cups are refilled from carried flasks. There is no instructor, no sign-up sheet and no performance for tourists — just the habit of showing up at the same patch of ground each morning.",
+    "07:15 — He tries one more sentence before turning back toward the station: \"能教我一下吗？\" — néng jiāo wǒ yíxià ma, \"could you show me once?\" The woman from the back row demonstrates a single movement twice, slowly, then waves him off with a palm open toward the path. By now the park is filling with commuters cutting through on their way to work. Ethan walks out with his hands still loose at his sides, having spent a week's worth of small talk in four Chinese words and an hour before breakfast."
+  ],
+  "voiceover": "早上六点半的南京玄武湖，不用开口也能加入——站在队伍最后面，跟着慢半拍就好。想学动作，就问一句「能教我一下吗？」，总有人愿意慢慢给你示范一遍。",
+  "video_prompt": "2.39:1 cinematic time-line study, four static tripod frames with one slow pan and a close-up insert. 06:05: the lakeside gate of Xuanwu Lake Park in Nanjing beside the railway station, damp stone paving, a man carrying cloth-wrapped birdcages, thermos steam on a bench. 06:25: a group of twenty moving through a slow tai chi form beside the water, a Canadian nurse in a plain jacket standing at the back edge of the row, half a beat behind. Close-up insert: hands turning slowly in the pale morning light. 06:50: a folding fan snapping open, wooden swords swinging in a low rhythm, causeways and reeds across flat grey-green water. 07:15: an older woman demonstrating one movement twice to the newcomer, then the path filling with commuters. Cool blue pre-sunrise light warming to soft gold, fine film grain, tactile editorial travel photography, no text or legible signage on screen.",
+  "date": "2026-12-24",
+  "tags": ["nanjing", "xuanwu lake", "tai chi", "park exercise", "morning walk", "chinese phrase", "public park"],
+  "read_time": 3
+}
