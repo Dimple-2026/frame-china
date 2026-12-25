@@ -12,3 +12,4 @@
 2026-12-22 | Where Do You Leave a Suitcase in Suzhou? | Suzhou | luggage-tag-suzhou | form: object
 2026-12-23 | I Learned to Order Breakfast by Pointing in Quanzhou | Quanzhou | breakfast-pointing-quanzhou | form: dialogue
 2026-12-24 | Tai Chi at Xuanwu Lake Park in Nanjing | Nanjing | tai-chi-xuanwu-lake-nanjing | form: time-line
+2026-12-25 | Which Ferry Terminal in Xiamen Goes to Gulangyu? | Xiamen | gulangyu-ferry-xiamen | form: field-note

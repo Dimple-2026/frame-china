@@ -1,0 +1,27 @@
+{
+  "slug": "gulangyu-ferry-xiamen",
+  "form": "field-note",
+  "title": "Which Ferry Terminal in Xiamen Goes to Gulangyu?",
+  "title_zh": "在厦门，去鼓浪屿该走哪个码头？",
+  "city": "Xiamen",
+  "city_zh": "厦门",
+  "identity": "Hannah, a Dutch architect spending two days in Xiamen to sketch the old villas across the water",
+  "identity_zh": "Hannah，一位荷兰建筑师，在厦门待两天，画水对岸那些老别墅的速写",
+  "scene": "Ferry Crossing",
+  "scene_zh": "轮渡",
+  "sensory": ["salt wind", "diesel ferry hum", "damp stone steps", "faded tile dust"],
+  "cover": "/static/images/xiamen-gulangyu-ferry.webp",
+  "excerpt": "In Xiamen, the ferry to Gulangyu leaves from a visitor terminal across the island, not the local pier by the old waterfront. Hannah, a Dutch architect, works out which gate to queue at before she crosses.",
+  "body": [
+    "The first wrong turn in Xiamen happens before anyone sees the sea. A visitor follows the word 轮渡 — ferry — toward the old waterfront and ends up at Lundu Pier, where the boats are for residents going home. Hannah, a Dutch architect with a sketchbook in her bag and her passport in her hand, has come to see the villa district across the channel, and there is no boat here for her. The sign she needed was not 轮渡 but 邮轮中心厦鼓码头 — the Cruise Center's Xiagu terminal, on the other side of Xiamen Island.",
+    "The ride across to the Cruise Center takes her away from the harbour front and into a bright, tiled visitor hall that feels more like a small airport than a pier. Here the first useful habit is to read the gate board before joining any queue: ferries go to two different piers on Gulangyu, Sanqiutian and Neicuo'ao, and the lines are split by destination. Hannah has chosen Sanqiutian because the lanes above it climb straight into the old village, where the verandas and tiled facades she came to draw sit close together. Her booking carries her passport name, so she keeps the passport out in her hand rather than packed at the bottom of her bag.",
+    "Waiting gives her time to read how the place works. Suitcase wheels rattle over the tile, a loudspeaker repeats gate calls, and staff release people in batches instead of one continuous line. Two small checks make the crossing uneventful: match the gate on the board to the pier printed on your booking, and look at the return notices posted at the hall before you leave the island. Hannah photographs the board with the same reflex she uses for building plans — one picture, and she will not have to guess on the way back.",
+    "On deck, the channel is short and windy, with the low green slope of Gulangyu rising ahead and gulls working the ferry wash. Then Sanqiutian Pier sets her down in a different soundscape entirely: no engines, no delivery scooters, only footsteps and the creak of wooden doors. The island has no cars for visitors, so every move is on foot and most of it is uphill, along worn stone steps that turn slick when sea air settles. She follows the slope past shuttered windows and iron balconies instead of the souvenir arrows, and within ten minutes the ferry horn is behind her.",
+    "By mid-afternoon she walks back down toward the water with dusty shoes and a notebook of elevations, and passes two travellers arguing in English over which boat goes where. It is an easy mistake to make, and an easy one to fix. If you carry only one sentence onto the island crossing, let it be this one for the visitor hall: \"去鼓浪屿在哪儿排队？\" — qù Gǔlàngyǔ zài nǎr páiduì, \"where do we queue for Gulangyu?\" Say the pier name after it, or show it on your phone, and someone will point to the right gate."
+  ],
+  "voiceover": "去鼓浪屿，别跟着「轮渡」的牌子走错码头。游客在邮轮中心厦鼓码头候船，先看清去三丘田还是内厝澳，再排队。上岛没有车，只有上坡和石阶。",
+  "video_prompt": "2.39:1 cinematic field-note in four short shots, opening with a slow pan across a bright tiled visitor terminal hall in Xiamen as travellers wait behind glass gate barriers, then a close-up insert of a hand holding an open passport beside a boarding slip. A Dutch woman architect in a linen shirt steps out onto the ferry deck, salt wind lifting her hair, the low green slope of Gulangyu rising across the diesel-blue channel. Final shoulder-level handheld shot: worn stone steps climbing between shaded colonial verandas and iron balconies on Gulangyu, no cars, a washing line in a courtyard, warm late-afternoon light raking across faded tile. Sound design: gate loudspeaker chimes, suitcase wheels on tile, low ferry engine and gulls, footsteps on damp stone, a distant wooden door creaking. Muted coastal blues and sun-bleached ochre, fine film grain, tactile editorial travel photography, no legible signage or text on screen.",
+  "date": "2026-12-25",
+  "tags": ["xiamen", "gulangyu", "ferry", "ferry terminal", "sanqiutian pier", "island day trip", "getting around", "chinese phrase"],
+  "read_time": 5
+}
