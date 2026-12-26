@@ -1,0 +1,27 @@
+{
+  "slug": "qingdao-seafood-slip",
+  "form": "object",
+  "title": "The Slip of Paper That Carries Qingdao's Sea",
+  "title_zh": "载着青岛大海的一张小票",
+  "city": "Qingdao",
+  "city_zh": "青岛",
+  "identity": "Marek, a Polish mechanical engineer on a shipyard assignment in Qingdao, who spends his free Saturday learning how the market works",
+  "identity_zh": "Marek，派驻青岛造船厂的波兰机械工程师，周末把逛市场当成另一种读图",
+  "scene": "Seafood Market",
+  "scene_zh": "海鲜市场",
+  "sensory": ["salt air", "wet tile", "clatter of shells", "draft beer foam"],
+  "cover": "/static/images/qingdao-seafood-slip.webp",
+  "excerpt": "At Qingdao's Yingkou Road seafood market, a small weighing slip turns a bag of live shellfish into a meal across the lane. Marek, a Polish engineer, learns to keep one piece of paper dry.",
+  "body": [
+    "The slip is the size of a ticket from a parking machine, printed on thin blue paper that goes soft at the corners. It carries a line of Chinese characters Marek cannot yet read, a column of figures he has learned not to stare at, and the square red mark of the scale. By the time he reaches the lane outside, the paper is already damp from the bag it has been clipped to. He folds it once and presses it into his shirt pocket, the way he used to carry a workshop measurement on the shipyard floor. In Qingdao, this small rectangle is the only thing standing between a bag of live shellfish and a cooked meal.",
+    "He got it at Yingkou Road Market, a few streets back from Taidong, where the morning arrives in crates. Along the covered rows, tanks bubble with clams, mussels and small fish, and the vendors lift a net the moment you point. Marek has spent his working life trusting marked gauges and legible labels; here he relies on a simpler sequence. Choose the seafood in a plastic bag, hand the bag to the vendor, and watch it go onto the scale at the end of the row. The slip comes off the scale clipped to the bag, and the bag comes back to you. Nothing is cooked here. The whole market is built around carrying that paper somewhere else.",
+    "The somewhere else is the row of small beer houses along the lane, where the windows steam up and tall glasses of draft beer stand on Formica tables. Marek walks in with the bag in one hand and the blue slip in the other, and says the one sentence he has written on the back of his hand: \"帮我加工一下，\" — bāng wǒ jiāgōng yíxià, \"could you cook this for me?\" The woman at the counter takes the slip, glances at the bag to match it, and asks by gesture whether he wants it steamed or stir-fried with garlic. He points at the bowl of clams on the next table, and she nods. The slip is not a receipt for a meal he has already bought; it is proof of what he brought in, so the kitchen cooks his own seafood and charges only for the cooking and the beer.",
+    "The kitchen is a glass partition away, and the noise comes through in waves: shells rattling in a steel colander, a wok flaring, the flat slap of a rag on wet tile. Marek sits on a low stool with a mug of cold draft sweating beside him and watches his clams arrive in a deep enamel bowl, showered with chopped green chilli and garlic, the broth clouded with salt. Around him, tables of shipyard workers and market vendors eat the same way — one bag, one slip, one shared plate of shellfish, beer passed from hand to hand. The air tastes of salt and yeast and hot oil, and the wet street outside throws the morning light back up through the doorway.",
+    "Later, back at the yard, he finds the blue slip folded in his shirt pocket, soft as cloth and faintly scented with garlic. It occurs to him that the market has taught him its whole grammar with one sheet of paper: go in the morning while the tanks are full, point at what you want, keep the slip dry, and carry both to the beer house across the lane. He has not needed to read a menu or bargain a single word. If you carry only one sentence to Yingkou Road, make it the one that turns a purchase into a meal: \"帮我加工一下\" — bāng wǒ jiāgōng yíxià, \"please cook this for me.\" Show the slip at the counter, point at a plate nearby if the words fail, and the sea on the other side of the city will find its way to your table."
+  ],
+  "voiceover": "「帮我加工一下」——在青岛营口路市场买完海鲜，秤上打出来的小票别扔。拎着袋子和票去旁边的啤酒屋，一起递给柜台，就有人替你做熟。",
+  "video_prompt": "2.39:1 cinematic object study, opening with a tight overhead insert of a thin blue weighing slip clipped to a damp plastic bag of live clams on a wet tile counter, a red scale mark half-smudged by water. A slow pan follows a Polish engineer in a work jacket carrying the bag through the covered rows of Yingkou Road Market in Qingdao, bubbling seafood tanks and vendors lifting nets. Cut to a static tripod frame at a small beer house across the lane: he hands the slip over a Formica counter, tall glasses of draft beer sweating in the morning light. Final close-up insert: an enamel bowl of steamed clams with chopped green chilli and garlic set down beside a mug of beer, steam rising. Sound design: shells rattling in a colander, water from the tanks, a wok flaring, low market voices, a mug set on tile. Muted coastal blues against warm amber steam, fine film grain, tactile editorial travel photography, no text or legible signage on screen.",
+  "date": "2026-12-26",
+  "tags": ["qingdao", "seafood market", "yingkou road market", "beer house", "draft beer", "ordering food", "chinese phrase", "local market"],
+  "read_time": 5
+}
