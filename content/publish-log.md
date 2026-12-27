@@ -14,3 +14,4 @@
 2026-12-24 | Tai Chi at Xuanwu Lake Park in Nanjing | Nanjing | tai-chi-xuanwu-lake-nanjing | form: time-line
 2026-12-25 | Which Ferry Terminal in Xiamen Goes to Gulangyu? | Xiamen | gulangyu-ferry-xiamen | form: field-note
 2026-12-26 | The Slip of Paper That Carries Qingdao's Sea | Qingdao | qingdao-seafood-slip | form: object
+2026-12-27 | I Waited in the Wrong Square at Changsha South | Changsha | night-pickup-changsha | form: scene
