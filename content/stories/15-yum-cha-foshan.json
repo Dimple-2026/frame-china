@@ -1,0 +1,27 @@
+{
+  "slug": "yum-cha-foshan",
+  "form": "dialogue",
+  "title": "How Do You Order Tea in a Foshan Dim Sum Hall?",
+  "title_zh": "在佛山茶楼，早茶到底该怎么点？",
+  "city": "Foshan",
+  "city_zh": "佛山",
+  "identity": "Nadia, a Belgian baker travelling through Guangdong to study steamed dough and tea halls",
+  "identity_zh": "Nadia，一位途经广东考察蒸制面点与茶楼的比利时面包师",
+  "scene": "Morning Tea",
+  "scene_zh": "早茶",
+  "sensory": ["bamboo steam", "pu'er earthiness", "clay teapot warmth", "trolley wheels on tile"],
+  "cover": "/static/images/foshan-yum-cha.webp",
+  "excerpt": "At a morning tea hall near Foshan's Ancestral Temple, a tea lady asks what to brew before anyone mentions food. Belgian baker Nadia learns the short exchanges behind dim sum, stamp cards and a teapot lid left ajar.",
+  "body": [
+    "「喝什么茶？」The woman with the kettle is already at the round table before Nadia has sat down. hē shénme chá — what tea? Behind her, a trolley of stacked bamboo steamers rattles past shared tables and lowered voices. Nadia, a Belgian baker who has come to Foshan to see how steam and dough are handled at this end of the world, has been holding a printed menu for two minutes without understanding why nobody is using it. She points at the characters 普洱 on the tea list. 「一壶普洱，」 she says. yì hú Pǔ'ěr — a pot of pu'er. The woman nods, sets down a clay pot, two small cups and a stiff paper card, and moves on.",
+    "The card is the thing to watch. A second woman pushes the trolley alongside the table and lifts a lid with a brief hiss. 「虾饺、烧卖、凤爪，要哪一笼？」 — xiājiǎo, shāomài, fèngzhuǎ, yào nǎ yì lóng, \"shrimp dumplings, pork siu mai, chicken feet — which basket?\" Nadia has no idea what is inside any of them, so she asks the question a baker would ask: 「这是什么馅的？」 zhè shì shénme xiàn de, \"what's the filling?\" The woman taps the rim of the first steamer. 「虾仁，」 she says — xiārén, \"shrimp\" — then points to the next basket and says 「猪肉」. Nadia holds up one finger, then two more for the pale custard buns on the lower tier. The auntie lifts the baskets off the trolley, stamps the paper card with a red mark, and slides it back across the table.",
+    "When the pot runs low, Nadia reaches for the tea list again and the woman stops her with a hand over the lid. At the next table, an older man has set his own lid crooked across the rim, leaving a gap. 「盖子这样放，就是要加水,」 she says — gàizi zhèyàng fàng, jiùshì yào jiā shuǐ, \"a lid like that means hot water.\" Nadia copies the angle. 「麻烦加点水，」 she tries, and the woman fills the pot from her tall metal kettle. máfan jiā diǎn shuǐ — \"could you top up the hot water?\" In this room, a tilted piece of ceramic does the work of a raised hand: nobody has to call across the hall, and the tea never goes cold.",
+    "Half an hour later the table has collected three empty bamboo baskets, two stamped lines and a thin film of steam on the window. Nadia says 「埋单」 — máidān, \"the bill, please\" — the word she has heard at every neighbouring table. The tea lady picks up the card and counts the red marks rather than the empty baskets stacked at the edge. Some halls hand you a printed sheet to tick instead of a card to stamp, but the logic is the same: the piece of paper stays on the table until you leave. Nadia folds the card into her notebook before she realises she no longer needs it.",
+    "On her way out, she passes the woman with the kettle and nods back at the clay pot. 「今天这壶不错，」 she says — jīntiān zhè hú búcuò, \"today's pot is good.\" 「早茶嘛，慢慢喝,」 the woman replies — zǎochá ma, mànmàn hē, \"it's morning tea, drink slowly.\" Outside, the steps of the Ancestral Temple are already busy, and the hall is filling for the midday crowd. Nadia has a notebook of dough textures and four short exchanges she could use again tomorrow: order the tea first, point at the steamer, leave the lid ajar for water, say 埋单 when you are done."
+  ],
+  "voiceover": "「一壶普洱，再来一笼虾饺。」佛山早茶先点茶、再点笼；茶壶盖掀开一条缝就是叫加水，吃完喊「埋单」。",
+  "video_prompt": "2.39:1 cinematic dialogue study, framed mostly at table height. Open with a tight overhead insert of stacked bamboo steamers, a red-stamped paper card and a clay teapot on a round Formica table in a Foshan morning tea hall near the Ancestral Temple. Handheld shoulder-level two-shot: a Belgian baker in a plain linen shirt facing a tea lady with a tall metal kettle as she sets down cups, then a trolley auntie lifting a steamer lid with a burst of white steam. Close-up inserts: a finger pointing at translucent shrimp dumplings, a red stamp pressed onto the card, a clay teapot lid tilted crooked across the rim. Finish on a static tripod wide frame of the shared tables, trolley wheels rolling over tile and soft window steam as the midday crowd begins to arrive. Warm diffused morning light, bamboo and damp tile textures, muted amber and jade tones, fine film grain, tactile editorial travel photography, no legible text or signage on screen.",
+  "date": "2026-12-28",
+  "tags": ["foshan", "yum cha", "dim sum", "morning tea", "ancestral temple", "ordering food", "teahouse", "chinese phrase"],
+  "read_time": 4
+}
