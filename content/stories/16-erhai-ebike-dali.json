@@ -1,0 +1,26 @@
+{
+  "slug": "erhai-ebike-dali",
+  "form": "time-line",
+  "title": "Four Hours by E-Bike Along Dali's Erhai West Shore",
+  "title_zh": "在大理，骑电动车沿洱海西岸的四小时",
+  "city": "Dali",
+  "city_zh": "大理",
+  "identity": "Ingrid, a Norwegian long-distance cyclist resting a sore knee in Dali, using a rented e-bike to scout the lakeshore before riding north",
+  "identity_zh": "Ingrid，一位膝盖不适、在大理休整的挪威长途骑行者，租电动车先探一遍洱海西岸的路线",
+  "scene": "Erhai E-Bike Ride",
+  "scene_zh": "洱海骑行",
+  "sensory": ["cool Erhai wind", "warm vinyl seat", "sun-warmed dust", "wet stone at the pier"],
+  "cover": "/static/images/dali-erhai-ebike.webp",
+  "excerpt": "From Dali Old Town's South Gate to the water at Longkan Pier, a rented e-bike turns the Erhai west shore into an unhurried half-day. Ingrid, a Norwegian cyclist resting a sore knee, checks charge, helmet and return point in four short stretches of the morning.",
+  "body": [
+    "08:20 — The rental shops clustered near the South Gate of Dali Old Town are already opening their shutters, rows of e-bikes parked nose to tail under striped awnings. Ingrid has come without her own bicycle this week, so she walks the line the way she would check a chain: tyres, brakes, the little basket, and the helmet handed over with the key. Before she pushes off, she asks the one question that decides the whole morning: \"这辆还有多少电？\" — zhè liàng hái yǒu duōshao diàn, \"how much charge does this one have left?\" The shop owner turns the handlebar display toward her and taps it. She photographs the number and the shopfront in the same frame, then rolls out before the tour groups fill the lane.",
+    "09:10 — Past the last tile roofs of the old town, the road drops toward Erhai and joins 环海西路, the west shore road, where a marked lane keeps two-wheeled traffic beside the water. The lake appears in flat silver strips between willows and low walls. Ingrid rides slowly on the e-bike's gentlest setting, her knee tucked out of the wind, watching where the lane narrows near village entrances. She passes 龙龛码头, Longkan Pier, where early arrivals are still standing on the stone steps with their backs to the sun, and keeps the helmet strap fastened even on the quiet stretch.",
+    "11:40 — At 磻溪村, Panxi Village, the famous bend in the lakeside path is busy with people stopping for photographs, so she leaves the e-bike in a marked parking bay and walks the last stretch on foot. The wind off the water has a cool edge that the midday sun does not quite erase; wet stone at the waterline smells of reed and silt. A short ride farther on, 才村 offers shaded tables and a bowl of something warm. The useful habit here is not to chase the whole shoreline in one go — the west side is enough for a half-day, and the villages are the reason to stop.",
+    "14:30 — She turns back before the light flattens and the afternoon wind picks up, and asks at the South Gate shop: \"还车点在哪里？\" — huánchē diǎn zài nǎlǐ, \"where is the return point?\" The owner points to a lined bay beside the awnings, not just anywhere along the curb. Ingrid parks inside the markings, takes the key back to the counter, and checks that the helmet goes with the bike. Four hours, one quiet shore, and no pedal stroke on the sore knee. If you rent an e-bike in Dali, the sequence is small and repeatable: check the charge before leaving, keep to the marked lakeside lane, use the designated parking bays at villages, and return inside the shop's own 还车点."
+  ],
+  "voiceover": "「这辆还有多少电？」在大理南门附近租电动车，先问电量、戴好头盔，再沿环海西路往龙龛、磻溪慢慢骑；还车前问一句「还车点在哪里？」，别停在路边就算还了。",
+  "video_prompt": "2.39:1 cinematic time-line study in four crisp cuts, no continuous handheld drift. Overhead insert of a scooter key, a worn helmet and a phone screen showing a charge display on a basket under a striped awning near Dali Old Town's South Gate. Static tripod frame at 08:20 as a Norwegian cyclist in a windbreaker rolls out past tile roofs; slow pan along the marked lakeside lane of the Erhai west shore, silver water flashing between willows. Close-up insert at 11:40 of an e-bike wheel stopping inside a painted parking bay near Panxi Village, then a short walk to the shoreline bend with wet stone and reeds. Final static tripod frame at 14:30: the bike parked squarely inside the shop's return bay beside the awnings, key handed back over a low counter. Cool blue lake wind against warm afternoon dust, fine film grain, tactile editorial travel photography, no legible text or signage on screen.",
+  "date": "2026-12-29",
+  "tags": ["dali", "erhai", "e-bike rental", "cycling", "erhai west shore", "panxi village", "longkan pier", "getting around", "yunnan", "chinese phrase"],
+  "read_time": 4
+}

@@ -16,3 +16,4 @@
 2026-12-26 | The Slip of Paper That Carries Qingdao's Sea | Qingdao | qingdao-seafood-slip | form: object
 2026-12-27 | I Waited in the Wrong Square at Changsha South | Changsha | night-pickup-changsha | form: scene
 2026-12-28 | How Do You Order Tea in a Foshan Dim Sum Hall? | Foshan | yum-cha-foshan | form: dialogue
+2026-12-29 | Four Hours by E-Bike Along Dali's Erhai West Shore | Dali | erhai-ebike-dali | form: time-line
