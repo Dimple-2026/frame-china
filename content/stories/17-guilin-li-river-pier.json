@@ -1,0 +1,27 @@
+{
+  "slug": "guilin-li-river-pier",
+  "form": "field-note",
+  "title": "In Guilin, I Learned to Name the Pier, Not the River",
+  "title_zh": "在桂林，我学会了说码头名字，而不是只说漓江",
+  "city": "Guilin",
+  "city_zh": "桂林",
+  "identity": "Eoin, an Irish parent travelling through Guangxi with his seven-year-old son, who has learned to ask for places by name instead of by landmark",
+  "identity_zh": "Eoin，一位带着七岁儿子穿行广西的爱尔兰家长，学会用具体名称而不是地标来问路",
+  "scene": "Li River Pier",
+  "scene_zh": "漓江码头",
+  "sensory": ["damp limestone", "diesel on the water", "cool morning railings", "osmanthus in the shade"],
+  "cover": "/static/images/guilin-mopanshan-pier.webp",
+  "excerpt": "Ask where to catch the Li River boat in Guilin and you may get two different directions. Eoin, travelling with his young son, finds that naming Mopanshan Pier solves the confusion before the morning taxi even leaves Guilin Railway Station.",
+  "body": [
+    "「漓江的船在哪里？」Eoin asked the question twice at the taxi rank outside Guilin Railway Station and got two different gestures, one toward the city centre and one toward the southeast. He had his seven-year-old son's small backpack over one shoulder and a morning that would not survive being sent to the wrong waterfront. The trouble was the question itself. In Guilin, the river is not one boat. The downstream cruise to Yangshuo leaves from 磨盘山码头, Mopanshan Pier, well outside the central streets; the Two Rivers Four Lakes evening loop boards from city-centre piers; and 兴坪, Xingping, the bend printed on the twenty-yuan note, is a riverside town you reach overland from Yangshuo rather than a boarding point in Guilin. Three perfectly reasonable answers to one vague question.",
+    "The fix is to name the place, not the experience. Eoin typed 磨盘山码头 into his phone and held the screen out to the driver: 「我要去磨盘山码头，」 he said — wǒ yào qù Mópánshān mǎtóu, \"I want to go to Mopanshan Pier.\" The driver glanced once and pulled away. The taxi passed osmanthus trees heavy with the previous night's rain and limestone hills rising abruptly behind low shopfronts, then kept going long after the central hotels had thinned out. That distance is the second thing to know: the pier sits beyond the city edge, so a morning departure needs room in the schedule before anyone starts counting minutes to the boat.",
+    "At the waterfront, the first thing Eoin looked for was not the boat but the ticket check. 「在哪里检票？」 he asked a staff member beside the barrier gate — zài nǎlǐ jiǎnpiào, \"where is the ticket check?\" He kept the tickets and passports together in one zip pocket so they could be shown without unpacking the child's snacks, and followed the line that was actually moving toward the gangway rather than the crowd gathering nearest the entrance. Before stepping aboard, he watched what other families were carrying and asked at the counter about the bags that should stay behind. Nothing about the morning depended on guessing; each answer came from watching one neighbouring family and asking one short question.",
+    "Early morning is the hour that makes the wait worthwhile. The light lies flat across the karst peaks, the water holds the colour of wet stone, and the air near the boarding rail carries a thin smell of diesel and damp limestone. By the time the larger groups arrive, the queue has thickened and the shade along the rail is gone. Eoin let his son stand at the cool metal railing with a hand on the sleeve, looking at the moored boats rather than leaning over, and bought water before they boarded instead of hunting for it once the river had opened out. The useful rhythm here is unhurried on purpose: arrive with margin, find the check, settle the bags, then let the child look at the water.",
+    "On the ride back from the pier, Eoin tested the sentence he wished he had known at the station: 「去阳朔的游船在哪儿上船？」— qù Yángshuò de yóuchuán zài nǎr shàngchuán, \"where do you board the cruise boat to Yangshuo?\" Written down, it does the work that pronunciation cannot always do in a busy taxi queue. He has stopped asking for the Li River. In Guilin, the river is everywhere; the pier is the detail that actually gets you onto the boat."
+  ],
+  "voiceover": "「去阳朔的游船在哪儿上船？」在桂林别只说「漓江」，把「磨盘山码头」写下来给司机看；早一点到，先找到检票口，再带孩子慢慢上船。",
+  "video_prompt": "Static tripod opening on a morning taxi queue outside Guilin Railway Station, limestone silhouettes soft in haze, an Irish father with a small backpack and his seven-year-old son beside him. Overhead insert of a phone screen showing four written Chinese characters held over a taxi window ledge, then a slow pan from osmanthus branches over wet pavement as the car leaves the central streets. Close-up insert of cool metal boarding railings with a child's hand resting on a sleeve, damp limestone and moored boats blurred beyond. Finish with a quiet handheld track along the pier queue toward the gangway, diesel haze on the water, flat early light, sound of a distant PA and water lapping against hulls. Muted warm grey-green tones, fine film grain, tactile editorial travel photography, no legible text or signage on screen.",
+  "date": "2026-12-31",
+  "tags": ["guilin", "li river", "mopanshan pier", "yangshuo", "boat boarding", "pier directions", "guilin railway station", "family travel", "chinese phrase"],
+  "read_time": 5
+}
