@@ -18,3 +18,4 @@
 2026-12-28 | How Do You Order Tea in a Foshan Dim Sum Hall? | Foshan | yum-cha-foshan | form: dialogue
 2026-12-29 | Four Hours by E-Bike Along Dali's Erhai West Shore | Dali | erhai-ebike-dali | form: time-line
 2026-12-31 | In Guilin, I Learned to Name the Pier, Not the River | Guilin | guilin-li-river-pier | form: field-note
+2027-01-01 | Who Scans Whom at a Wuhan Night Stall? | Wuhan | who-scans-whom-wuhan | form: object
